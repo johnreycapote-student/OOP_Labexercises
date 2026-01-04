@@ -12,3 +12,4 @@ public class UrbanVerticalAxisWindTurbine extends WindTurbine {
         return super.generateEnergy() * 0.9;
     }
 }
+

@@ -1,5 +1,5 @@
 public class HydroGenerator extends EnergySource {
-    protected double waterFlowRateLps;
+    private double waterFlowRateLps;
 
     public HydroGenerator(String name, double capacityKwh, String location, double waterFlowRateLps) {
         super(name, capacityKwh, location);
@@ -7,6 +7,7 @@ public class HydroGenerator extends EnergySource {
     }
 
     public double generateEnergy() {
-        return capacityKwh * (waterFlowRateLps / 100);
+        return getCapacityKwh() * (waterFlowRateLps / 100);
     }
 }
+

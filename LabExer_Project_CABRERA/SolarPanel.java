@@ -1,5 +1,5 @@
 public class SolarPanel extends EnergySource {
-    protected double efficiency;
+    private double efficiency;
 
     public SolarPanel(String name, double capacityKwh, String location, double efficiency) {
         super(name, capacityKwh, location);
@@ -7,6 +7,6 @@ public class SolarPanel extends EnergySource {
     }
 
     public double generateEnergy() {
-        return capacityKwh * efficiency;
+        return getCapacityKwh() * efficiency;
     }
 }

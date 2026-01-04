@@ -12,3 +12,4 @@ public class RunOfRiverMicroHydro extends HydroGenerator {
         return super.generateEnergy();
     }
 }
+

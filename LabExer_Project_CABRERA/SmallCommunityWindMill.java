@@ -12,3 +12,4 @@ public class SmallCommunityWindMill extends WindTurbine {
         return super.generateEnergy();
     }
 }
+

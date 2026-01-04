@@ -12,3 +12,4 @@ public class SolarCanopy extends SolarPanel {
         return super.generateEnergy() + coverageArea * 0.1;
     }
 }
+

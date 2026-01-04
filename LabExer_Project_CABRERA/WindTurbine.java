@@ -1,5 +1,5 @@
 public class WindTurbine extends EnergySource {
-    protected double avgWindSpeedKmh;
+    private double avgWindSpeedKmh;
 
     public WindTurbine(String name, double capacityKwh, String location, double avgWindSpeedKmh) {
         super(name, capacityKwh, location);
@@ -7,6 +7,6 @@ public class WindTurbine extends EnergySource {
     }
 
     public double generateEnergy() {
-        return capacityKwh * (avgWindSpeedKmh / 100);
+        return getCapacityKwh() * (avgWindSpeedKmh / 100);
     }
 }

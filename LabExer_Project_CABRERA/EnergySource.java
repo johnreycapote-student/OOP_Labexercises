@@ -1,26 +1,24 @@
 public class EnergySource {
-    protected String name;
-    protected double capacityKwh;
-    protected String location;
-    protected boolean isActive;
+    private String name;
+    private double capacityKwh;
+    private String location;
 
     public EnergySource(String name, double capacityKwh, String location) {
         this.name = name;
         this.capacityKwh = capacityKwh;
         this.location = location;
-        this.isActive = false;
     }
 
-    public void activate() {
-        isActive = true;
+    public String getName() {
+        return name;
     }
 
-    public void deactivate() {
-        isActive = false;
+    public double getCapacityKwh() {
+        return capacityKwh;
     }
 
-    public String getStatus() {
-        return isActive ? "Active" : "Inactive";
+    public String getLocation() {
+        return location;
     }
 
     public double generateEnergy() {
